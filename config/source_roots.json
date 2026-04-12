@@ -1,0 +1,17 @@
+{
+  "canonical_handle": "@super.schnoodle",
+  "brand_name": "Super Schnoodle",
+  "main_character": "Benji",
+  "persona_layer": "Mr. Dog",
+  "timezone": "America/Denver",
+  "workspace_root": "..",
+  "sources": {
+    "monthly_assets": "../All_Monthly_Pictures",
+    "weekly_assets": "../All_Instagram Posts_Weekly",
+    "strategy_docs": "../All_Strategy_Docs",
+    "manus_api_note": "../manus-personal-api.txt"
+  },
+  "exports": {
+    "notion": "exports/notion"
+  }
+}

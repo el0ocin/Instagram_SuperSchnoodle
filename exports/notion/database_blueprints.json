@@ -1,0 +1,112 @@
+{
+  "dashboard_name": "Benji Brand OS",
+  "databases": [
+    {
+      "name": "Asset Library",
+      "title_property": "asset_id",
+      "properties": [
+        "asset_id",
+        "canonical_name",
+        "normalized_name",
+        "primary_local_path",
+        "extension",
+        "drive_file_url",
+        "drive_folder_url",
+        "media_type",
+        "source_bucket",
+        "source_folder",
+        "month_bucket",
+        "week_label",
+        "week_date",
+        "canonical_tags",
+        "pillar",
+        "owner_in_frame",
+        "health_anxiety_flag",
+        "hero_score",
+        "format_readiness",
+        "review_status",
+        "instance_count"
+      ],
+      "csv": "asset_library.csv"
+    },
+    {
+      "name": "Content Calendar",
+      "title_property": "calendar_id",
+      "properties": [
+        "calendar_id",
+        "date",
+        "week_folder",
+        "theme",
+        "publish_window",
+        "status",
+        "campaign_drive_url"
+      ],
+      "csv": "content_calendar.csv"
+    },
+    {
+      "name": "Post Pipeline",
+      "title_property": "post_id",
+      "properties": [
+        "post_id",
+        "pillar",
+        "theme",
+        "asset_ids",
+        "caption_draft",
+        "hook",
+        "on_screen_text",
+        "cta",
+        "audio_shortlist_notes",
+        "publish_target",
+        "approval_status",
+        "adaptation_status"
+      ],
+      "csv": "post_pipeline.csv"
+    },
+    {
+      "name": "Audio Shortlist",
+      "title_property": "audio_id",
+      "properties": [
+        "audio_id",
+        "post_id",
+        "mode",
+        "selection_notes",
+        "verify_in_instagram",
+        "status"
+      ],
+      "csv": "audio_shortlist.csv"
+    },
+    {
+      "name": "Reputation Queue",
+      "title_property": "queue_id",
+      "properties": [
+        "queue_id",
+        "date",
+        "action_type",
+        "target_account_or_topic",
+        "why_it_matters",
+        "draft_comment",
+        "draft_reply",
+        "draft_outreach",
+        "tone_check",
+        "outcome"
+      ],
+      "csv": "reputation_queue.csv"
+    },
+    {
+      "name": "Performance & Insights",
+      "title_property": "post_id",
+      "properties": [
+        "post_id",
+        "post_url",
+        "reach",
+        "saves",
+        "shares",
+        "comments",
+        "watch_time",
+        "retention_notes",
+        "next_action_insight"
+      ],
+      "csv": "performance_insights.csv"
+    }
+  ]
+}

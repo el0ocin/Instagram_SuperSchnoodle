@@ -1,0 +1,62 @@
+{
+  "timezone": "America/Denver",
+  "cadence_version": "2026-04-12",
+  "philosophy": "Four required feed posts per week plus one optional timely/current arc slot so the account stays consistent without becoming a content mill.",
+  "source_notes": [
+    "Sprout Social 2026 shows Instagram strongest on Tuesdays 1-7 p.m. and Wednesdays 12-9 p.m. local time.",
+    "Buffer 2026 shows Wednesday and Thursday strongest overall, with weekday evenings and Wednesday midday performing well.",
+    "Hootsuite 2025 Mountain Time guidance still suggests weekend posting can work locally, but weekends are weaker overall, so Saturday is treated as a lighter optional slot."
+  ],
+  "slots": [
+    {
+      "slot_id": "sat_current_arc",
+      "offset_days": 0,
+      "day_name": "Saturday",
+      "time": "16:30",
+      "required": false,
+      "slot_role": "current-arc",
+      "label": "Current Arc / Holiday / Real-Life Benji",
+      "format_hint": "single-image-or-reel"
+    },
+    {
+      "slot_id": "sun_weekend_arc",
+      "offset_days": 1,
+      "day_name": "Sunday",
+      "time": "18:30",
+      "required": true,
+      "slot_role": "weekend-arc",
+      "label": "Weekend Ritual or Lifestyle Arc",
+      "format_hint": "single-image-or-carousel"
+    },
+    {
+      "slot_id": "tue_reach_reel",
+      "offset_days": 3,
+      "day_name": "Tuesday",
+      "time": "13:00",
+      "required": true,
+      "slot_role": "reach",
+      "label": "Archive Reach Reel",
+      "format_hint": "reel"
+    },
+    {
+      "slot_id": "wed_anchor_post",
+      "offset_days": 4,
+      "day_name": "Wednesday",
+      "time": "19:00",
+      "required": true,
+      "slot_role": "anchor",
+      "label": "Best Post of the Week",
+      "format_hint": "reel-or-carousel"
+    },
+    {
+      "slot_id": "fri_community_post",
+      "offset_days": 6,
+      "day_name": "Friday",
+      "time": "15:00",
+      "required": true,
+      "slot_role": "community",
+      "label": "Community / Save / Relatable Post",
+      "format_hint": "carousel-or-reel"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "pillars": {
+    "viral_reach": "Short-form reach content built around unusual movement, standoffs, or visually distinctive behavior.",
+    "community": "Emotionally grounded content around attachment, anxiety, medication, and the owner bond.",
+    "engagement": "Relatable observations, carousels, and save-worthy moments that deepen audience affinity.",
+    "reputation": "Draft comments, replies, and outreach written in the Mr. Dog voice."
+  },
+  "tag_groups": {
+    "superman": [
+      "superman",
+      "leap",
+      "harness",
+      "fly"
+    ],
+    "shadow_dog": [
+      "shadow",
+      "following",
+      "laying on me",
+      "me and benji",
+      "bathroom"
+    ],
+    "anxiety_journey": [
+      "anxiety",
+      "vet",
+      "meds",
+      "reconcile",
+      "prozac",
+      "afraid",
+      "shaking"
+    ],
+    "medicated_homebody": [
+      "sleep",
+      "sleeping",
+      "blanket",
+      "couch",
+      "bed",
+      "chilling",
+      "cozy",
+      "vent"
+    ],
+    "food_politics": [
+      "snack",
+      "treat",
+      "kibble",
+      "eating",
+      "picky eater",
+      "food"
+    ],
+    "tiny_adventures": [
+      "car",
+      "drive",
+      "mountain",
+      "outside",
+      "dutch bros",
+      "pond",
+      "walk"
+    ],
+    "grooming_arc": [
+      "haircut",
+      "shaggy",
+      "groom"
+    ],
+    "chaos_play": [
+      "toy",
+      "puzzle",
+      "trick",
+      "zoomies",
+      "playing",
+      "ping pong"
+    ]
+  },
+  "no_go_phrases": [
+    "living his best life",
+    "best boy",
+    "just a dog",
+    "doggo",
+    "pupper",
+    "cutest ever",
+    "my heart is full",
+    "who rescued who"
+  ],
+  "audio_modes": {
+    "heroic": "Search for rising audio that gives a tiny moment unnecessary importance.",
+    "contrast/comedic": "Search for audio that makes mundane behavior sound overqualified or formally absurd.",
+    "understated/trend-aware": "Search for current soft-spoken or minimal audio that leaves room for on-screen text and dry narration."
+  }
+}
