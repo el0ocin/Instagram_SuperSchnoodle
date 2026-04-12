@@ -5,7 +5,7 @@ import json
 import re
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -27,6 +27,8 @@ DOC_EXTENSIONS = {
     ".pdf": "pdf",
     ".docx": "docx",
 }
+
+MANUAL_PUBLISH_WINDOW = "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
 
 SOURCE_PRIORITY = {
     "monthly_archive": 0,
@@ -121,6 +123,57 @@ def parse_week_folder(folder_name: str) -> tuple[str | None, str | None]:
     week_label = f"Week {match.group(1)}"
     week_date = f"{match.group(2)}-{match.group(3)}-{int(match.group(4)):02d}"
     return week_label, week_date
+
+
+def extract_week_number(folder_name: str) -> int | None:
+    week_label, _ = parse_week_folder(folder_name)
+    if not week_label:
+        return None
+    try:
+        return int(week_label.split()[-1])
+    except (IndexError, ValueError):
+        return None
+
+
+def build_content_week_code(folder_name: str, week_date: str | None) -> str:
+    week_number = extract_week_number(folder_name)
+    if not week_number:
+        return slugify(folder_name)
+
+    year = date.fromisoformat(week_date).year if week_date else date.today().year
+    base_code = f"{year}-W{week_number:02d}"
+    extra_match = re.search(r"Week\s+\d+_[0-9]{4}-[0-9]{2}-[0-9]{1,2}_(.+)", folder_name)
+    if extra_match:
+        return f"{base_code}-{slugify(extra_match.group(1))}"
+    return base_code
+
+
+def campaign_sort_key(folder: Path) -> tuple[str, str]:
+    _, week_date = parse_week_folder(folder.name)
+    return week_date or "9999-99-99", folder.name
+
+
+def choose_active_campaign(campaigns: list[dict[str, Any]], today: date) -> dict[str, Any] | None:
+    ready_campaigns = [campaign for campaign in campaigns if campaign["asset_count"] and campaign["week_date"]]
+    if not ready_campaigns:
+        return None
+
+    def parse_campaign_date(campaign: dict[str, Any]) -> date:
+        return date.fromisoformat(campaign["week_date"])
+
+    current = [
+        campaign
+        for campaign in ready_campaigns
+        if parse_campaign_date(campaign) <= today <= parse_campaign_date(campaign) + timedelta(days=6)
+    ]
+    if current:
+        return sorted(current, key=parse_campaign_date)[0]
+
+    upcoming = [campaign for campaign in ready_campaigns if parse_campaign_date(campaign) >= today]
+    if upcoming:
+        return sorted(upcoming, key=parse_campaign_date)[0]
+
+    return sorted(ready_campaigns, key=parse_campaign_date)[-1]
 
 
 def parse_month_bucket(path_parts: list[str]) -> str:
@@ -378,11 +431,10 @@ def build_weekly_campaigns(ctx: RepositoryContext, sync_map: list[dict[str, Any]
             assets_by_folder[row["source_folder"]].append(row)
 
     campaigns: list[dict[str, Any]] = []
-    for folder in sorted(p for p in weekly_root.iterdir() if p.is_dir()):
+    for folder in sorted((p for p in weekly_root.iterdir() if p.is_dir()), key=campaign_sort_key):
         week_label, week_date = parse_week_folder(folder.name)
         if week_date:
-            iso_date = date.fromisoformat(week_date)
-            campaign_id = f"CAM-{iso_date.isocalendar().year}-W{iso_date.isocalendar().week:02d}"
+            campaign_id = f"CAM-{build_content_week_code(folder.name, week_date)}"
         else:
             campaign_id = f"CAM-{slugify(folder.name)}"
         instances = assets_by_folder.get(folder.name, [])
@@ -400,7 +452,7 @@ def build_weekly_campaigns(ctx: RepositoryContext, sync_map: list[dict[str, Any]
                 "drive_folder_id": drive_folder.get("id"),
                 "drive_folder_url": drive_folder.get("url"),
                 "status": "ready" if instances else "shell",
-                "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM",
+                "publish_window": MANUAL_PUBLISH_WINDOW,
             }
         )
     return campaigns
@@ -592,8 +644,7 @@ def choose_concepts_for_campaign(campaign: dict[str, Any], assets: list[dict[str
     ]
     concepts: list[dict[str, Any]] = []
     used_assets: set[str] = set()
-    iso_date = date.fromisoformat(campaign["week_date"]) if campaign["week_date"] else date.today()
-    base_prefix = f"POST-{iso_date.isocalendar().year}-W{iso_date.isocalendar().week:02d}"
+    base_prefix = f"POST-{build_content_week_code(campaign['folder_name'], campaign['week_date'])}"
 
     for theme in theme_priority:
         themed_assets = [asset for asset in ranked if theme in asset["canonical_tags"] and asset["asset_id"] not in used_assets]
@@ -815,8 +866,7 @@ def build_system() -> dict[str, Any]:
     assets, sync_map = canonicalize_assets(media_instances)
     strategy_docs = scan_strategy_docs(ctx)
     campaigns = build_weekly_campaigns(ctx, sync_map)
-    non_empty_campaigns = [campaign for campaign in campaigns if campaign["asset_count"]]
-    active_campaign = max(non_empty_campaigns, key=lambda row: row["week_date"]) if non_empty_campaigns else None
+    active_campaign = choose_active_campaign(campaigns, date.today())
     packet_rows: list[dict[str, Any]] = []
     packet_markdown = ""
     if active_campaign:

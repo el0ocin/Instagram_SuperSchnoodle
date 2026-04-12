@@ -1,160 +1,6 @@
 [
   {
-    "campaign_id": "CAM-2026-W24",
-    "folder_name": "Week 10_2026-06-13",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 10_2026-06-13",
-    "week_label": "Week 10",
-    "week_date": "2026-06-13",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": null,
-    "drive_folder_url": null,
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W25",
-    "folder_name": "Week 11_2026-06-20",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 11_2026-06-20",
-    "week_label": "Week 11",
-    "week_date": "2026-06-20",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": null,
-    "drive_folder_url": null,
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W26",
-    "folder_name": "Week 12_2026-06-27",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 12_2026-06-27",
-    "week_label": "Week 12",
-    "week_date": "2026-06-27",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1tW9_s0GGToOkoydb9CXYaOx14zuLXDSF",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1tW9_s0GGToOkoydb9CXYaOx14zuLXDSF",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W27",
-    "folder_name": "Week 13_2026-07-04",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 13_2026-07-04",
-    "week_label": "Week 13",
-    "week_date": "2026-07-04",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": null,
-    "drive_folder_url": null,
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W27",
-    "folder_name": "Week 13_2026-07-04_4th of July",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 13_2026-07-04_4th of July",
-    "week_label": "Week 13",
-    "week_date": "2026-07-04",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": null,
-    "drive_folder_url": null,
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W28",
-    "folder_name": "Week 14_2026-07-11",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 14_2026-07-11",
-    "week_label": "Week 14",
-    "week_date": "2026-07-11",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1kwzCFsRQAiui1aYyCLiNhZOgA0-H15Ox",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1kwzCFsRQAiui1aYyCLiNhZOgA0-H15Ox",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W29",
-    "folder_name": "Week 15_2026-07-18",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 15_2026-07-18",
-    "week_label": "Week 15",
-    "week_date": "2026-07-18",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": null,
-    "drive_folder_url": null,
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W30",
-    "folder_name": "Week 16_2026-07-25",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 16_2026-07-25",
-    "week_label": "Week 16",
-    "week_date": "2026-07-25",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1z7C-RB9NX8XhYXUSIeLC2FNI7vlfOb30",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1z7C-RB9NX8XhYXUSIeLC2FNI7vlfOb30",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W31",
-    "folder_name": "Week 17_2026-08-01",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 17_2026-08-01",
-    "week_label": "Week 17",
-    "week_date": "2026-08-01",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1RPUfn2b8imxysQ22FMhaROPIg7iDvTSk",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1RPUfn2b8imxysQ22FMhaROPIg7iDvTSk",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W32",
-    "folder_name": "Week 18_2026-08-8",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 18_2026-08-8",
-    "week_label": "Week 18",
-    "week_date": "2026-08-08",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1kj2dy1oMGugLk4YAYnqYgyLXVHUsRV7r",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1kj2dy1oMGugLk4YAYnqYgyLXVHUsRV7r",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W33",
-    "folder_name": "Week 19_2026-08-15",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 19_2026-08-15",
-    "week_label": "Week 19",
-    "week_date": "2026-08-15",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1MkipA_RrTpuXzL0fO8TPMYlOE30CYeye",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1MkipA_RrTpuXzL0fO8TPMYlOE30CYeye",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W15",
+    "campaign_id": "CAM-2026-W01",
     "folder_name": "Week 1_2026-04-11",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 1_2026-04-11",
     "week_label": "Week 1",
@@ -165,24 +11,10 @@
     "drive_folder_id": "1nUfLNRbg7dTaQ9r0j53Z6cd36QiReXS1",
     "drive_folder_url": "https://drive.google.com/drive/folders/1nUfLNRbg7dTaQ9r0j53Z6cd36QiReXS1",
     "status": "ready",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W34",
-    "folder_name": "Week 20_2026-08-22",
-    "local_folder_path": "All_Instagram Posts_Weekly/Week 20_2026-08-22",
-    "week_label": "Week 20",
-    "week_date": "2026-08-22",
-    "asset_count": 0,
-    "image_count": 0,
-    "video_count": 0,
-    "drive_folder_id": "1OGqDIFS0np5BZHSzcAPleMv3wTV_r4Hm",
-    "drive_folder_url": "https://drive.google.com/drive/folders/1OGqDIFS0np5BZHSzcAPleMv3wTV_r4Hm",
-    "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
-  },
-  {
-    "campaign_id": "CAM-2026-W16",
+    "campaign_id": "CAM-2026-W02",
     "folder_name": "Week 2_2026-04-18",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 2_2026-04-18",
     "week_label": "Week 2",
@@ -193,10 +25,10 @@
     "drive_folder_id": "1iPZwFh1Gv2la2iaXAmxaUtqELqH6xar8",
     "drive_folder_url": "https://drive.google.com/drive/folders/1iPZwFh1Gv2la2iaXAmxaUtqELqH6xar8",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W17",
+    "campaign_id": "CAM-2026-W03",
     "folder_name": "Week 3_2026-04-25",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 3_2026-04-25",
     "week_label": "Week 3",
@@ -207,10 +39,10 @@
     "drive_folder_id": "1bjb9MvqRZZwMSDOfIVYCpxJaSYZXw0ZS",
     "drive_folder_url": "https://drive.google.com/drive/folders/1bjb9MvqRZZwMSDOfIVYCpxJaSYZXw0ZS",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W18",
+    "campaign_id": "CAM-2026-W04",
     "folder_name": "Week 4_2026-05-02",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 4_2026-05-02",
     "week_label": "Week 4",
@@ -221,10 +53,10 @@
     "drive_folder_id": "1VmIFg5IruT4FNKlmRSQAmtst25n98sY1",
     "drive_folder_url": "https://drive.google.com/drive/folders/1VmIFg5IruT4FNKlmRSQAmtst25n98sY1",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W19",
+    "campaign_id": "CAM-2026-W04-cinco-de-mayo",
     "folder_name": "Week 4_2026-05-05_Cinco de Mayo",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 4_2026-05-05_Cinco de Mayo",
     "week_label": "Week 4",
@@ -235,10 +67,10 @@
     "drive_folder_id": "1igzQeSLQSN8SHlKxeeBFket0pCek43_D",
     "drive_folder_url": "https://drive.google.com/drive/folders/1igzQeSLQSN8SHlKxeeBFket0pCek43_D",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W19",
+    "campaign_id": "CAM-2026-W05",
     "folder_name": "Week 5_2026-05-09",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 5_2026-05-09",
     "week_label": "Week 5",
@@ -249,10 +81,10 @@
     "drive_folder_id": "1gUxGj46m7PzWm02r_BOsK4n2MPvBwxj_",
     "drive_folder_url": "https://drive.google.com/drive/folders/1gUxGj46m7PzWm02r_BOsK4n2MPvBwxj_",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W19",
+    "campaign_id": "CAM-2026-W05-mothers-day",
     "folder_name": "Week 5_2026-05-10_Mothers Day",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 5_2026-05-10_Mothers Day",
     "week_label": "Week 5",
@@ -263,10 +95,10 @@
     "drive_folder_id": "1G7UxOa9DSS1RjqzIYx5P-MpO3dNid3p0",
     "drive_folder_url": "https://drive.google.com/drive/folders/1G7UxOa9DSS1RjqzIYx5P-MpO3dNid3p0",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W20",
+    "campaign_id": "CAM-2026-W06",
     "folder_name": "Week 6_2026-05-16",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 6_2026-05-16",
     "week_label": "Week 6",
@@ -277,10 +109,10 @@
     "drive_folder_id": "1Tvo3nn_udxItVvB1i7hHfgM09YfY76wJ",
     "drive_folder_url": "https://drive.google.com/drive/folders/1Tvo3nn_udxItVvB1i7hHfgM09YfY76wJ",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W21",
+    "campaign_id": "CAM-2026-W07",
     "folder_name": "Week 7_2026-05-23",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 7_2026-05-23",
     "week_label": "Week 7",
@@ -291,10 +123,10 @@
     "drive_folder_id": "1N-Qy58-RYXYrtvn1Rs9v7WgUD-llHsdK",
     "drive_folder_url": "https://drive.google.com/drive/folders/1N-Qy58-RYXYrtvn1Rs9v7WgUD-llHsdK",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W22",
+    "campaign_id": "CAM-2026-W07-memorial-day",
     "folder_name": "Week 7_2026-05-25_Memorial Day",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 7_2026-05-25_Memorial Day",
     "week_label": "Week 7",
@@ -305,10 +137,10 @@
     "drive_folder_id": "1agvdNKldwNH5cNoz4VS7AmiTxQaXHDDB",
     "drive_folder_url": "https://drive.google.com/drive/folders/1agvdNKldwNH5cNoz4VS7AmiTxQaXHDDB",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W22",
+    "campaign_id": "CAM-2026-W08",
     "folder_name": "Week 8_2026-05-30",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 8_2026-05-30",
     "week_label": "Week 8",
@@ -319,10 +151,10 @@
     "drive_folder_id": "1iXDM3Jd1gcKxsviUt7tiQr4otkxUfb8_",
     "drive_folder_url": "https://drive.google.com/drive/folders/1iXDM3Jd1gcKxsviUt7tiQr4otkxUfb8_",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W23",
+    "campaign_id": "CAM-2026-W08-birthday-post",
     "folder_name": "Week 8_2026-06-01_Birthday Post",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 8_2026-06-01_Birthday Post",
     "week_label": "Week 8",
@@ -333,10 +165,10 @@
     "drive_folder_id": "1CWzJo0DEpYE_QCidNvGgrcbqS30qVgCt",
     "drive_folder_url": "https://drive.google.com/drive/folders/1CWzJo0DEpYE_QCidNvGgrcbqS30qVgCt",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   },
   {
-    "campaign_id": "CAM-2026-W23",
+    "campaign_id": "CAM-2026-W09",
     "folder_name": "Week 9_2026-06-06",
     "local_folder_path": "All_Instagram Posts_Weekly/Week 9_2026-06-06",
     "week_label": "Week 9",
@@ -347,6 +179,174 @@
     "drive_folder_id": "1lyrQx-_DtPmLXEAJIHFWlDeZlqL5Ewdh",
     "drive_folder_url": "https://drive.google.com/drive/folders/1lyrQx-_DtPmLXEAJIHFWlDeZlqL5Ewdh",
     "status": "shell",
-    "publish_window": "Sunday 6 PM / Wednesday 12 PM / Thursday 9 AM"
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W10",
+    "folder_name": "Week 10_2026-06-13",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 10_2026-06-13",
+    "week_label": "Week 10",
+    "week_date": "2026-06-13",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": null,
+    "drive_folder_url": null,
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W11",
+    "folder_name": "Week 11_2026-06-20",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 11_2026-06-20",
+    "week_label": "Week 11",
+    "week_date": "2026-06-20",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": null,
+    "drive_folder_url": null,
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W12",
+    "folder_name": "Week 12_2026-06-27",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 12_2026-06-27",
+    "week_label": "Week 12",
+    "week_date": "2026-06-27",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1tW9_s0GGToOkoydb9CXYaOx14zuLXDSF",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1tW9_s0GGToOkoydb9CXYaOx14zuLXDSF",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W13",
+    "folder_name": "Week 13_2026-07-04",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 13_2026-07-04",
+    "week_label": "Week 13",
+    "week_date": "2026-07-04",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": null,
+    "drive_folder_url": null,
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W13-4th-of-july",
+    "folder_name": "Week 13_2026-07-04_4th of July",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 13_2026-07-04_4th of July",
+    "week_label": "Week 13",
+    "week_date": "2026-07-04",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": null,
+    "drive_folder_url": null,
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W14",
+    "folder_name": "Week 14_2026-07-11",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 14_2026-07-11",
+    "week_label": "Week 14",
+    "week_date": "2026-07-11",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1kwzCFsRQAiui1aYyCLiNhZOgA0-H15Ox",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1kwzCFsRQAiui1aYyCLiNhZOgA0-H15Ox",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W15",
+    "folder_name": "Week 15_2026-07-18",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 15_2026-07-18",
+    "week_label": "Week 15",
+    "week_date": "2026-07-18",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": null,
+    "drive_folder_url": null,
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W16",
+    "folder_name": "Week 16_2026-07-25",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 16_2026-07-25",
+    "week_label": "Week 16",
+    "week_date": "2026-07-25",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1z7C-RB9NX8XhYXUSIeLC2FNI7vlfOb30",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1z7C-RB9NX8XhYXUSIeLC2FNI7vlfOb30",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W17",
+    "folder_name": "Week 17_2026-08-01",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 17_2026-08-01",
+    "week_label": "Week 17",
+    "week_date": "2026-08-01",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1RPUfn2b8imxysQ22FMhaROPIg7iDvTSk",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1RPUfn2b8imxysQ22FMhaROPIg7iDvTSk",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W18",
+    "folder_name": "Week 18_2026-08-8",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 18_2026-08-8",
+    "week_label": "Week 18",
+    "week_date": "2026-08-08",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1kj2dy1oMGugLk4YAYnqYgyLXVHUsRV7r",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1kj2dy1oMGugLk4YAYnqYgyLXVHUsRV7r",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W19",
+    "folder_name": "Week 19_2026-08-15",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 19_2026-08-15",
+    "week_label": "Week 19",
+    "week_date": "2026-08-15",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1MkipA_RrTpuXzL0fO8TPMYlOE30CYeye",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1MkipA_RrTpuXzL0fO8TPMYlOE30CYeye",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
+  },
+  {
+    "campaign_id": "CAM-2026-W20",
+    "folder_name": "Week 20_2026-08-22",
+    "local_folder_path": "All_Instagram Posts_Weekly/Week 20_2026-08-22",
+    "week_label": "Week 20",
+    "week_date": "2026-08-22",
+    "asset_count": 0,
+    "image_count": 0,
+    "video_count": 0,
+    "drive_folder_id": "1OGqDIFS0np5BZHSzcAPleMv3wTV_r4Hm",
+    "drive_folder_url": "https://drive.google.com/drive/folders/1OGqDIFS0np5BZHSzcAPleMv3wTV_r4Hm",
+    "status": "shell",
+    "publish_window": "Sat 4:30 PM optional / Sun 6:30 PM / Tue 1:00 PM / Wed 7:00 PM / Fri 3:00 PM"
   }
 ]
