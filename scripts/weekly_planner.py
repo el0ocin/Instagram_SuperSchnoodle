@@ -569,7 +569,10 @@ def scaffold_weekly_posts() -> dict[str, Any]:
         write_text(week_path / "00_week_plan.md", week_plan)
         write_text(ctx.repo_root / "content" / "weekly-plans" / f"{slugify(week_path.name)}.md", week_plan)
 
-    manifest_rows = sorted(slot_rows, key=lambda row: (row["planning_date"], row["post_date"], row["post_time"]))
+    manifest_rows = sorted(
+        slot_rows,
+        key=lambda row: (row["planning_date"], row["week_folder"], row["post_date"], row["post_time"]),
+    )
     write_json(ctx.repo_root / "data" / "manifests" / "post_slots.json", manifest_rows)
     write_csv(ctx.repo_root / "content" / "weekly-plans" / "master_schedule.csv", manifest_rows)
 

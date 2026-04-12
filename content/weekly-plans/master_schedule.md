@@ -134,41 +134,17 @@ This file mirrors the local weekly posting folders and should stay aligned with 
 ## Week 13_2026-07-04
 
 - 2026-07-04 at `16:30` - Dutch Bros arc [optional]
-
-## Week 13_2026-07-04_4th of July
-
-- 2026-07-04 at `16:30` - Special event: 4th of July [optional]
-
-## Week 13_2026-07-04
-
 - 2026-07-05 at `18:30` - Shadow dog [required]
-
-## Week 13_2026-07-04_4th of July
-
-- 2026-07-05 at `18:30` - Tiny adventure [required]
-
-## Week 13_2026-07-04
-
 - 2026-07-07 at `13:00` - Superman but fragile [required]
-
-## Week 13_2026-07-04_4th of July
-
-- 2026-07-07 at `13:00` - Walk refusal / route objection [required]
-
-## Week 13_2026-07-04
-
 - 2026-07-08 at `19:00` - Superman but fragile [required]
-
-## Week 13_2026-07-04_4th of July
-
-- 2026-07-08 at `19:00` - Special event: 4th of July [required]
-
-## Week 13_2026-07-04
-
 - 2026-07-10 at `15:00` - Bond / shadow dog [required]
 
 ## Week 13_2026-07-04_4th of July
 
+- 2026-07-04 at `16:30` - Special event: 4th of July [optional]
+- 2026-07-05 at `18:30` - Tiny adventure [required]
+- 2026-07-07 at `13:00` - Walk refusal / route objection [required]
+- 2026-07-08 at `19:00` - Special event: 4th of July [required]
 - 2026-07-10 at `15:00` - Food politics [required]
 
 ## Week 14_2026-07-11
